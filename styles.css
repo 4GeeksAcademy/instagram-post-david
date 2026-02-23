@@ -1,0 +1,54 @@
+html {
+    margin: 0;
+}
+
+body {
+    background: #EAEAEA;
+    margin: 0;
+}
+
+header {
+    background: white;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 19.4px;
+}
+
+.post {
+    background: white;
+    margin: 0 auto;
+    max-width: 650px;
+    border-radius: 10px;
+}
+
+.feed {
+   margin: 0 auto;
+    max-width: 650px; 
+}
+
+.postheader {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 10px;
+}
+
+.postfooter {
+    padding: 10px;
+} 
+
+img {
+    width: 100%;
+}
+
+.title {
+    font-weight: bold;
+} 
+
+.day {
+    color: grey;
+    margin-right: 15px;
+}
